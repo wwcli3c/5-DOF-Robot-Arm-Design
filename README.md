@@ -1,10 +1,22 @@
-# 5-DOF Robot Arm
+<p align="center"><img src="assets/banner.svg" width="100%" alt="5-DOF Robot Arm. A five-joint arm designed in Onshape, with files for 3D printing, SolidWorks and Parasolid."></p>
 
 A mechanical design for a robotic arm with five degrees of freedom, modelled in Onshape. The parts are included in formats for 3D printing, SolidWorks and other CAD software.
 
-![Front view of the arm assembly in Onshape](Screenshot.png)
+<p align="center">
+  <a href="#demo"><img src="assets/nav/demo.svg" width="32%" alt="Demo: The arm in motion"></a>
+  <a href="#joints"><img src="assets/nav/joints.svg" width="32%" alt="Joints: Five degrees of freedom"></a>
+  <a href="#files"><img src="assets/nav/files.svg" width="32%" alt="Files: STL, SLDPRT, Parasolid"></a>
+</p>
 
-[Open the model in Onshape](https://cad.onshape.com/documents/ea1968bf1f93a7b7128dfc4e/w/ed606135b0eac99c5626c661/e/9ea1401845a2349fb8ab942e)
+<p align="center"><img src="https://img.shields.io/badge/Onshape-CAD-1b5faa?style=for-the-badge" alt="Onshape"> <img src="https://img.shields.io/badge/SolidWorks-CAD-d71920?style=for-the-badge" alt="SolidWorks"></p>
+
+## Demo
+
+<p align="center"><img src="assets/demo.gif" width="100%" alt="The arm turning at the base while the shoulder and elbow bend"></p>
+
+<sub>Rendered from the STL files in this repository. The base, shoulder and elbow are moving; the colours are for illustration.</sub>
+
+**[Open the model in Onshape](https://cad.onshape.com/documents/ea1968bf1f93a7b7128dfc4e/w/ed606135b0eac99c5626c661/e/9ea1401845a2349fb8ab942e)** to turn it and move the joints yourself.
 
 ## Joints
 
@@ -18,15 +30,17 @@ A mechanical design for a robotic arm with five degrees of freedom, modelled in 
 
 The joints are revolute mates, so the assembly can be moved in Onshape to check its range.
 
+![Front view of the arm assembly in Onshape](assets/screenshots/onshape-front-view.png)
+
 ## Files
 
 | Folder | Format | Use |
 |---|---|---|
-| `Part Studio .stl/` | STL | 3D printing |
-| `sldw/` | SLDPRT | SolidWorks |
-| `Assembly 1/` | Parasolid | Other CAD software |
+| [`cad/stl/`](cad/stl) | STL | 3D printing. GitHub shows these in 3D |
+| [`cad/solidworks/`](cad/solidworks) | SLDPRT | SolidWorks |
+| [`cad/parasolid/`](cad/parasolid) | X_T | Other CAD software |
 
-`Project.html`, `Robot Arm.html` and `Project files_files/` are a saved copy of the Onshape web page and are not needed to use the model.
+The parts are numbered from the base up: `01-base`, `02-shoulder`, `03-link`, `04-gripper`. `docs/onshape-export/` is a saved copy of the Onshape web page and is not needed to use the model.
 
 ## Limitations
 
