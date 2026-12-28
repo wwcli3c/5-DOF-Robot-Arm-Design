@@ -1,57 +1,43 @@
-# 5 DOF Robot Arm - Onshape Design
+# 5-DOF Robot Arm
 
-This project is a 3D model of a robotic arm with 5 Degrees of Freedom (DOF), designed using Onshape. It is intended for educational, prototyping, or simulation purposes.
+A mechanical design for a robotic arm with five degrees of freedom, modelled in Onshape. The parts are included in formats for 3D printing, SolidWorks and other CAD software.
 
-##The project link
-(https://cad.onshape.com/documents/ea1968bf1f93a7b7128dfc4e/w/ed606135b0eac99c5626c661/e/9ea1401845a2349fb8ab942e)
+![Front view of the arm assembly in Onshape](Screenshot.png)
 
-## Overview
+[Open the model in Onshape](https://cad.onshape.com/documents/ea1968bf1f93a7b7128dfc4e/w/ed606135b0eac99c5626c661/e/9ea1401845a2349fb8ab942e)
 
-The robotic arm consists of 5 independent joints, allowing motion in five axes. The structure includes a fixed base and multiple links connected via rotational joints (revolute mates in Onshape).
+## Joints
 
-### Degrees of Freedom:
+| Joint | Motion | Purpose |
+|---|---|---|
+| Base | Yaw | Turns the whole arm |
+| Shoulder | Pitch | Raises and lowers the first link |
+| Elbow | Pitch | Moves the second link |
+| Wrist 1 | Pitch | Tilts the wrist |
+| Wrist 2 | Roll | Rotates the tool |
 
-1. **Base Rotation (Yaw)** – Allows rotation of the entire arm around the vertical axis.
-2. **Shoulder Joint (Pitch)** – Lifts the first arm segment up and down.
-3. **Elbow Joint (Pitch)** – Moves the second arm segment forward and backward.
-4. **Wrist Joint 1 (Pitch)** – Controls up/down movement of the wrist.
-5. **Wrist Joint 2 (Roll)** – Enables wrist rotation for tool or gripper alignment.
+The joints are revolute mates, so the assembly can be moved in Onshape to check its range.
 
-## Structure
+## Files
 
-The robotic arm is composed of:
+| Folder | Format | Use |
+|---|---|---|
+| `Part Studio .stl/` | STL | 3D printing |
+| `sldw/` | SLDPRT | SolidWorks |
+| `Assembly 1/` | Parasolid | Other CAD software |
 
-- **Base**: Circular fixed part mounted on the ground or a platform.
-- **Link 1 (Shoulder Arm)**: The first main moving arm.
-- **Link 2 (Elbow Arm)**: The second moving arm.
-- **Wrist Joints (1 & 2)**: Small rotating parts for wrist articulation.
-- **Gripper (optional)**: Not included in this version, but can be added easily.
+`Project.html`, `Robot Arm.html` and `Project files_files/` are a saved copy of the Onshape web page and are not needed to use the model.
 
-## Onshape Setup
+## Limitations
 
-1. Open the [shared Onshape document](https://cad.onshape.com/documents/e4f74b5f6df5bb65a1d8d61a/w/20dbfa7fef9c6c9fa2b1d5c7/e/b220b44d8f504ec5e259fa95).
-2. Duplicate it to your workspace to make modifications.
-3. Use the `Assembly` tab to simulate movement via `Revolute Mates`.
-4. Each part is fully parametric and can be resized or customized.
+This is a mechanical model in millimetres. It has no electronics, and its load capacity has not been analysed.
 
-## Use Cases
+## Next steps
 
-- Simulation and testing in robotics projects.
-- Mechanical engineering and design practice.
-- Educational demonstrations for DOF and kinematics.
-- Basis for adding servo motors and microcontroller-based control (Arduino, Raspberry Pi, etc).
-
-## Export
-
-You can export parts as STL files for 3D printing or import them into simulation tools like Gazebo or ROS.
-
-## Notes
-
-- Designed with millimeter units.
-- Compatible with standard modeling and simulation pipelines.
-- No electronics are included in the model; mechanical only.
+- Add mounts for specific servo motors
+- Export a URDF for simulation in ROS 2
+- Connect it to the [Robot Arm Control Panel](https://github.com/wwcli3c/Robot-Arm-Control-Panel)
 
 ## License
 
 Free to use and modify for non-commercial or educational purposes.
-
