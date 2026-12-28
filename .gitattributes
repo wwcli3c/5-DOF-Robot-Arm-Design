@@ -1,3 +1,1 @@
-"Project files_files/**" linguist-vendored
-"Project.html" linguist-vendored
-"Robot Arm.html" linguist-vendored
+docs/onshape-export/** linguist-vendored
